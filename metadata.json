@@ -1,0 +1,7 @@
+{
+  "name": "USDT\u200A",
+  "symbol": "USDT\u200A",
+  "decimals": 6,
+  "description": "USD-pegged stablecoin (demo jetton).",
+  "image": "https://raw.githubusercontent.com/spothq/cryptocurrency-icons/master/128/color/usdt.png"
+}
